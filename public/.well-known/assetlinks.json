@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.pricinghelper.app",
+    "sha256_cert_fingerprints": ["E9:9A:B4:A2:5F:22:4A:41:1A:04:49:4F:6F:4C:1E:6C:5D:0C:EB:DB:BA:3F:DE:3E:DA:E1:D3:79:DD:F5:2A:CB"]
+  }
+}]
